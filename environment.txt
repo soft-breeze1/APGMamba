@@ -1,0 +1,17 @@
+# 1. Create and activate the conda environment
+conda create -n apgmamba python=3.10 -y
+conda activate apgmamba
+
+# 2. Install PyTorch (CUDA 11.8)
+pip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu118
+
+# 3. Install the remaining dependencies
+pip install -r requirements.txt
+
+# 4. Install causal-conv1d and mamba-ssm (versions used: causal_conv1d 1.5.0.post8, mamba_ssm 2.2.4)
+pip install causal-conv1d==1.5.0.post8
+pip install mamba-ssm==2.2.4
+
+# 5. Inside Docker, install the OpenCV runtime libraries if missing:
+apt-get update
+apt-get install -y libgl1-mesa-glx libglib2.0-0
