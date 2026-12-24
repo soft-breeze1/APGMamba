@@ -45,10 +45,11 @@ data/
 ├── LSUI/
 │   ├── train/{input,target}     # 3,879 pairs
 │   └── valid/{input,target}     # 400 pairs (L400)
+├── C60/                         # 60 challenging images from UIEB (no reference)
 └── U45/                         # 45 unpaired images
 ```
 
-C60 and U45 are used for no-reference evaluation. For training, the torchvision VGG16 weights (`vgg16-397923af.pth`) are needed in the repo root (or pass the path with `--vgg_path`).
+C60 and U45 are used for no-reference evaluation (`blind_metrics.py`); use `--test_dir ./data/C60` for C60 and `--test_dir ./data/U45` for U45. For training, the torchvision VGG16 weights (`vgg16-397923af.pth`) are needed in the repo root (or pass the path with `--vgg_path`).
 
 ## Training
 
