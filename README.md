@@ -4,14 +4,14 @@ Code for the paper:
 
 **APGMamba: An Adaptive Physics-Guided Mamba Network for Underwater Image Enhancement in Marine Environments**
 
-## Pretrained models
+## Pretrained models and datasets
 
-The models trained on UIEB and LSUI are available on Baidu Netdisk:
+The pretrained models (UIEB and LSUI) and the datasets are available on Baidu Netdisk:
 
-- Link: https://pan.baidu.com/s/15vMEWhxJpbBijFKOEbcxxw?pwd=f3hq
-- Extraction code: f3hq
+- Link: https://pan.baidu.com/s/1BRMotxEugXvXcCZku2tamA?pwd=48tt
+- Extraction code: 48tt
 
-Put the downloaded files here:
+The shared folder contains `pretrained_models/` and `data/`. Put the pretrained weights here:
 
 ```
 pretrained_models/
