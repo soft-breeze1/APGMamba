@@ -6,12 +6,12 @@ Code for the paper:
 
 ## Pretrained models and datasets
 
-The pretrained models (UIEB and LSUI) and the datasets are available on Baidu Netdisk:
+The pretrained models (UIEB and LSUI), the datasets, and the prebuilt wheels are available on Baidu Netdisk:
 
-- Link: https://pan.baidu.com/s/1BRMotxEugXvXcCZku2tamA?pwd=48tt
-- Extraction code: 48tt
+- Link: https://pan.baidu.com/s/16Ovt338BNKeqz_oDzJ4-5Q?pwd=pdhy
+- Extraction code: pdhy
 
-The shared folder contains `pretrained_models/` and `data/`. Put the pretrained weights here:
+The shared folder contains `pretrained_models/`, `data/`, and `installers/`. Put the pretrained weights here:
 
 ```
 pretrained_models/
@@ -28,10 +28,16 @@ conda create -n apgmamba python=3.10 -y
 conda activate apgmamba
 pip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu118
 pip install -r requirements.txt
-pip install causal-conv1d==1.5.0.post8 mamba-ssm==2.2.4
 ```
 
-`causal-conv1d` and `mamba-ssm` need to match the PyTorch and CUDA versions (we used causal_conv1d 1.5.0.post8 and mamba_ssm 2.2.4). See `environment.txt` for the full setup commands.
+Then install `causal_conv1d` and `mamba_ssm`. Prebuilt wheels for Python 3.10 + PyTorch 2.2.0 + CUDA 11.8 (Linux x86_64) are provided in the `installers/` folder of the Baidu Netdisk link:
+
+```bash
+pip install causal_conv1d-1.5.0.post8+cu11torch2.2cxx11abiFALSE-cp310-cp310-linux_x86_64.whl
+pip install mamba_ssm-2.2.4+cu11torch2.2cxx11abiFALSE-cp310-cp310-linux_x86_64.whl
+```
+
+These two packages need to match your PyTorch and CUDA versions (we used causal_conv1d 1.5.0.post8 and mamba_ssm 2.2.4). Alternatively, install them from source or PyPI (`pip install causal-conv1d==1.5.0.post8 mamba-ssm==2.2.4`). See `environment.txt` for the full setup commands.
 
 ## Data
 
